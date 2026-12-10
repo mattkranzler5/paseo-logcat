@@ -4,6 +4,6 @@
   "description": "Streams Android logcat from adb into a Paseo side panel",
   "media": [],
   "requirements": {
-    "paseo": ">=0.20.2"
+    "paseo": ">=0.20.1"
   }
 }

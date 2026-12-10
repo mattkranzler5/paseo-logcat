@@ -14,7 +14,7 @@ A [Paseo](https://paseo.sh) plugin that shows Android `adb logcat` output in a p
 
 ## Requirements
 
-- Paseo 0.20.2 or later, with plugins turned on in **Settings → Plugins → Enable plugins**.
+- Paseo 0.20.1 or later, with plugins turned on in **Settings → Plugins → Enable plugins**.
 - The Android SDK platform tools (`adb`) on the machine that runs the Paseo daemon.
 - An emulator or device running Android 8 or later. Older devices stream, but package filtering may not work.
 
