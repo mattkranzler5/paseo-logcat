@@ -1,4 +1,4 @@
-# Logcat for Paseo
+# Paseo Logcat
 
 A [Paseo](https://paseo.sh) plugin that shows Android `adb logcat` output in a panel beside your agents. It opens in the Explorer side panel or as a workspace tab, and it filters with the same query language as Android Studio's Logcat.
 
