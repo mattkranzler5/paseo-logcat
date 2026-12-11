@@ -2,7 +2,7 @@
   "id": "paseo-logcat",
   "name": "Logcat",
   "description": "Streams Android logcat from adb into a Paseo side panel",
-  "media": [],
+  "media": ["assets/screenshot.png"],
   "requirements": {
     "paseo": ">=0.20.1"
   }
